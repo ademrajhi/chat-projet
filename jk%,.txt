@@ -1,0 +1,25 @@
+1. Initialize wordCount = 0
+2. Initialize vowelCount = 0
+3. Initialize inWord = false
+4. Loop: Read each character ch from input until the point '.'
+    a. If ch is a vowel (a, e, i, o, u, A, E, I, O, U):
+        - Increment vowelCount by 1
+    b. If ch is not a space and not a period:
+        - If inWord is false:
+            - Set inWord = true
+            - Increment wordCount by 1
+    c. Else if ch is a space:
+        - Set inWord = false
+5. When ch is '.', end the loop.
+6. Output wordCount and vowelCount
+
+1. Initialize Set1 = [3, 1, 7, 9]
+2. Initialize Set2 = [2, 4, 1, 9, 3]
+3. Initialize sum = 0
+4. For each element e1 in Set1:
+    a. If e1 is NOT in Set2:
+        - Add e1 to sum
+5. For each element e2 in Set2:
+    a. If e2 is NOT in Set1:
+        - Add e2 to sum
+6. Output sum
